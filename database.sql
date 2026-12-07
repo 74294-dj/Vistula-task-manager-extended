@@ -1,6 +1,3 @@
--- Vistula Task Manager Extended – database schema
--- Run in Supabase: SQL Editor -> New query -> paste -> Run.
--- Use a NEW Supabase project (or separate tables) so Assignment 1 data is untouched.
 
 drop table if exists tasks;
 drop table if exists categories;
