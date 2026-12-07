@@ -3,9 +3,9 @@
 **Student ID:** 74294
 **GitHub:** [74294-dj](https://github.com/74294-dj)
 
-**Deployed application:** https://74294-dj.github.io/vistula-task-manager-extended/
-**Statistics page:** https://74294-dj.github.io/vistula-task-manager-extended/statistics.html
-**info.json:** https://74294-dj.github.io/vistula-task-manager-extended/info.json
+**Deployed application:** https://74294-dj.github.io/Vistula-task-manager-extended/
+**Statistics page:** https://74294-dj.github.io/Vistula-task-manager-extended/statistics.html
+**info.json:** https://74294-dj.github.io/Vistula-task-manager-extended/info.json
 
 A task manager built with HTML, CSS and JavaScript, hosted on GitHub Pages. It talks directly to the Supabase (PostgreSQL) REST API; there is no separate backend.
 
