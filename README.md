@@ -73,8 +73,8 @@ curl -X PATCH "<URL>/rest/v1/tasks?id=eq.1" -H "apikey: <ANON_KEY>" \
 ```
 
 ## Pull Requests (team collaboration)
-- Partner's PR into this repository (statistics page): <LINK_TO_MERGED_PR_1>
-- My PR into my partner's repository (equivalent functionality): <LINK_TO_MERGED_PR_2>
+- Partner's PR into this repository (statistics page): <https://github.com/74294-dj/Vistula-task-manager-extended/pull/1#top>
+- My PR into my partner's repository (equivalent functionality): <https://github.com/vistula-team-project-74294/patch-1>
 
 ## Run locally
 Serve the folder with any static server (e.g. `python -m http.server`) and open `http://localhost:8000`. Opening `index.html` directly via `file://` will not work because `config.json` is loaded with `fetch`.
